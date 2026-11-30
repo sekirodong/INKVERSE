@@ -1,0 +1,457 @@
+[
+  {
+    "id": 0, "name": "愚者", "name_en": "The Fool", "arcana": "major", "element": "air", "number": 0,
+    "description": "新的开始，纯真信念",
+    "rws_symbolism": {
+      "dominant_colors": ["黄色（智力清晰/启蒙）", "白色（纯真）"],
+      "key_symbols": ["白玫瑰（纯粹意图）", "悬崖（未知的飞跃）", "小白狗（本能与忠诚）", "行囊（未开发的潜能）"],
+      "figure_gaze": "仰望天空，背对悬崖",
+      "landscape": "高山悬崖边缘，阳光普照"
+    },
+    "upright_core": "新开始、纯真信念、纵身一跃的勇气、对未知的信任",
+    "reversed_modes": {
+      "blocked": "恐惧未知导致的停滞不前，拒绝冒险",
+      "overactive": "鲁莽冲动、不计后果的行动，忽视现实警示",
+      "internalized": "内在的自我怀疑压制了本真的冲动"
+    },
+    "jungian_archetype": "纯真的冒险者",
+    "shadow_aspect": "否认现实的危险性，以天真逃避责任"
+  },
+  {
+    "id": 1, "name": "魔术师", "name_en": "The Magician", "arcana": "major", "element": "air", "number": 1,
+    "description": "创造力，意志的显化",
+    "rws_symbolism": {
+      "dominant_colors": ["红色（行动力）", "白色（纯净意图）", "黄色（智力）"],
+      "key_symbols": ["无限大符号∞（无限可能与循环因果）", "四元素工具（意志的物质化）", "指天触地姿态（天人合一）", "红玫瑰与白百合（欲望与纯净的平衡）"],
+      "figure_gaze": "目视前方，姿态自信",
+      "landscape": "花园中，上有天穹下有花丛"
+    },
+    "upright_core": "创造力的显化、意志力的集中、资源的整合运用、沟通与说服力",
+    "reversed_modes": {
+      "blocked": "才能被压抑或未被发现，缺乏自信去展示能力",
+      "overactive": "操纵他人、欺骗、过度自信导致的失误",
+      "internalized": "空有计划但缺乏行动，停留在构想阶段"
+    },
+    "jungian_archetype": "创造者与沟通者",
+    "shadow_aspect": "利用才智操控他人，或以巧言掩盖真相"
+  },
+  {
+    "id": 2, "name": "女祭司", "name_en": "The High Priestess", "arcana": "major", "element": "water", "number": 2,
+    "description": "直觉，内在智慧",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色（潜意识/直觉）", "白色（纯净）", "黑色（未知与神秘）"],
+      "key_symbols": ["黑白柱（二元对立的门户）", "帷幕后的水面（隐藏的潜意识）", "月牙冠（直觉与周期）", "Torah卷轴（隐秘知识）"],
+      "figure_gaze": "平视前方，沉静而深邃",
+      "landscape": "两根柱子之间，帷幕遮蔽背后的水域"
+    },
+    "upright_core": "直觉力的觉醒、潜意识的信息浮出、内在智慧、神秘感与等待时机",
+    "reversed_modes": {
+      "blocked": "忽略直觉传递的信号，过度依赖逻辑或外部意见",
+      "overactive": "过度沉浸于幻想或神秘主义，脱离现实",
+      "internalized": "内在智慧丰沛但不愿分享或表达，封闭自我"
+    },
+    "jungian_archetype": "阿尼玛（内在女性原型）",
+    "shadow_aspect": "以神秘感作为情感隔离的面具"
+  },
+  {
+    "id": 3, "name": "皇后", "name_en": "The Empress", "arcana": "major", "element": "earth", "number": 3,
+    "description": "丰饶，滋养",
+    "rws_symbolism": {
+      "dominant_colors": ["绿色（生长/自然）", "黄色（丰收）", "红色点缀（生命力）"],
+      "key_symbols": ["麦穗（丰收与物质丰盛）", "金星符号♀（爱与美）", "瀑布（情感的自然流动）", "皇冠十二星（自然法则的统治）"],
+      "figure_gaze": "面朝观者，温柔而笃定",
+      "landscape": "繁茂的花园与森林，瀑布流淌"
+    },
+    "upright_core": "丰饶与物质充盈、母性关怀与滋养力、感官享受、创造力的孕育",
+    "reversed_modes": {
+      "blocked": "创造力枯竭或自我照顾的严重忽视，无法滋养自己或他人",
+      "overactive": "过度溺爱或控制、物质挥霍、对他人的过度依附",
+      "internalized": "丰富的内在情感世界但无法向外表达"
+    },
+    "jungian_archetype": "伟大母亲",
+    "shadow_aspect": "以爱的名义控制，或因匮乏感而囤积"
+  },
+  {
+    "id": 4, "name": "皇帝", "name_en": "The Emperor", "arcana": "major", "element": "fire", "number": 4,
+    "description": "权威，秩序",
+    "rws_symbolism": {
+      "dominant_colors": ["红色（权力/行动力）", "橙色（统治力）", "灰色（石头的坚固）"],
+      "key_symbols": ["公羊头（白羊座/开拓与征服）", "权杖与宝球（世俗权力）", "石头宝座（不可动摇的秩序）", "甲胄（防御与纪律）"],
+      "figure_gaze": "直视前方，目光锐利坚定",
+      "landscape": "荒凉的山脉，无植被的石质环境"
+    },
+    "upright_core": "权威与领导力、秩序与结构、纪律与意志力、父性保护",
+    "reversed_modes": {
+      "blocked": "缺乏纪律和结构，无法建立或维持秩序",
+      "overactive": "专制独裁、过度控制、僵化不变通",
+      "internalized": "内在有领导力但不愿承担外在的权威角色"
+    },
+    "jungian_archetype": "父亲与统治者",
+    "shadow_aspect": "以权威压制异见，将控制伪装为保护"
+  },
+  {
+    "id": 5, "name": "教皇", "name_en": "The Hierophant", "arcana": "major", "element": "earth", "number": 5,
+    "description": "传统，精神指引",
+    "rws_symbolism": {
+      "dominant_colors": ["红色（世俗权力）", "灰色（体制）", "金色（神圣权威）"],
+      "key_symbols": ["三重冠（三界统治权）", "交叉钥匙（开启与封闭的权力）", "两位信徒（集体服从与传承）", "大教堂柱（体制的支撑）"],
+      "figure_gaze": "俯视信徒，神态庄严",
+      "landscape": "教堂或庙宇内部"
+    },
+    "upright_core": "传统价值观与信仰体系、导师与精神权威、正规教育与体制认证、文化传承",
+    "reversed_modes": {
+      "blocked": "无法从传统中获取指引，缺乏导师或精神支持",
+      "overactive": "过度依赖教条和权威，丧失独立思考",
+      "internalized": "质疑主流价值但保持沉默顺从"
+    },
+    "jungian_archetype": "智慧老人（制度化形态）",
+    "shadow_aspect": "以教义之名控制思想，恐惧挑战权威"
+  },
+  {
+    "id": 6, "name": "恋人", "name_en": "The Lovers", "arcana": "major", "element": "air", "number": 6,
+    "description": "选择，关系",
+    "rws_symbolism": {
+      "dominant_colors": ["黄色/橙色（热情/明晰）", "绿色（生命力）", "蓝色（灵性/天空）"],
+      "key_symbols": ["天使拉斐尔（愈合与保护）", "知识树与生命树（二元选择）", "赤裸双人（真实与脆弱）", "太阳（意识的光照）"],
+      "figure_gaze": "女性仰望天使，男性注视女性",
+      "landscape": "伊甸园，火山与瀑布"
+    },
+    "upright_core": "重大抉择的十字路口、深层关系的建立、价值观的对齐、真实自我与社会期待的抉择",
+    "reversed_modes": {
+      "blocked": "回避必须做出的选择，在两端之间无限犹豫",
+      "overactive": "冲动决策、在关系中失去自我边界",
+      "internalized": "已在心中做出选择但不敢面对后果"
+    },
+    "jungian_archetype": "灵魂伴侣与对立面的整合",
+    "shadow_aspect": "将选择的恐惧伪装为等待命运"
+  },
+  {
+    "id": 7, "name": "战车", "name_en": "The Chariot", "arcana": "major", "element": "water", "number": 7,
+    "description": "胜利，意志力",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色（水元素/情感）", "金色（胜利）", "黑白狮身人面像"],
+      "key_symbols": ["黑白斯芬克斯（驾驭对立力量）", "星冠（天命加持）", "方形胸铠（意志的物质化）", "城市背景（已离开舒适区）"],
+      "figure_gaze": "目视远方，坚定前行",
+      "landscape": "离开城市，驰骋于开阔地带"
+    },
+    "upright_core": "坚定不移的意志力、突破障碍的行动力、通过纪律驾驭矛盾、阶段性胜利",
+    "reversed_modes": {
+      "blocked": "意志力瘫痪，无法驾驭内心的矛盾力量",
+      "overactive": "强行推进而忽视路径的合理性，霸道行事",
+      "internalized": "内心充满战斗力但外在表现犹豫不决"
+    },
+    "jungian_archetype": "征服者与自我掌控",
+    "shadow_aspect": "将控制欲伪装为意志力"
+  },
+  {
+    "id": 8, "name": "力量", "name_en": "Strength", "arcana": "major", "element": "fire", "number": 8,
+    "description": "勇气，内在力量",
+    "rws_symbolism": {
+      "dominant_colors": ["黄色（精神力量）", "白色（纯净意图）", "红色点缀（生命力）"],
+      "key_symbols": ["无限大符号∞（与魔术师呼应，循环的力量）", "温柔驯服狮子（以柔克刚）", "花环腰带（美德的约束力）", "远山（已征服的挑战）"],
+      "figure_gaze": "低头注视狮子，神态温和",
+      "landscape": "平原之上，远方山脉"
+    },
+    "upright_core": "内在力量的觉醒、以温柔驾驭恐惧与本能、耐心与持久力、勇气不依赖武力",
+    "reversed_modes": {
+      "blocked": "对自己的内在力量缺乏信心，被恐惧或自卑主导",
+      "overactive": "过度压制情绪或本能需求，伪装坚强",
+      "internalized": "拥有强大的内在力量但选择不使用它"
+    },
+    "jungian_archetype": "与阴影的整合者",
+    "shadow_aspect": "以隐忍掩盖压抑，长期积累可能爆发"
+  },
+  {
+    "id": 9, "name": "隐者", "name_en": "The Hermit", "arcana": "major", "element": "earth", "number": 9,
+    "description": "内省，寻找真理",
+    "rws_symbolism": {
+      "dominant_colors": ["灰色（中立/客观）", "蓝色背景（深邃的精神世界）", "金色灯光（智慧之光）"],
+      "key_symbols": ["提灯（照亮内在的智慧之光）", "六角星灯芯（所罗门封印/完整的智慧）", "手杖（经验的支撑）", "山巅位置（远离尘世的孤独）"],
+      "figure_gaze": "低头注视灯光，俯视脚下",
+      "landscape": "雪山之巅，独自站立"
+    },
+    "upright_core": "主动退隐与深度内省、寻找内在真理、智慧的孤独、成为自己的导师",
+    "reversed_modes": {
+      "blocked": "孤立而非孤独——被动的社交退缩，而非主动的内省选择",
+      "overactive": "过度封闭、拒绝一切外界帮助和连接",
+      "internalized": "拥有智慧但自我怀疑、不相信自己的洞见价值"
+    },
+    "jungian_archetype": "智慧老人",
+    "shadow_aspect": "以清高为名义逃避人际关系的挑战"
+  },
+  {
+    "id": 10, "name": "命运之轮", "name_en": "Wheel of Fortune", "arcana": "major", "element": "fire", "number": 10,
+    "description": "变化，命运转折",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色（命运的深邃）", "金色/橙色（转变之光）"],
+      "key_symbols": ["巨轮（循环往复的命运）", "四角生物（固定的业力法则）", "上升与下降的生物（幸运的无常）", "阿努比斯与蛇（对立力量的平衡）"],
+      "figure_gaze": "轮盘无人操控",
+      "landscape": "天空中悬浮，超越世俗"
+    },
+    "upright_core": "命运的重大转折点、循环与因果法则的运作、机遇之窗的开启、无常即是唯一的常",
+    "reversed_modes": {
+      "blocked": "抗拒不可避免的变化，试图控制不可控之事",
+      "overactive": "生活中变化过于频繁，无法稳定扎根",
+      "internalized": "感知到转变即将来临但选择忽视信号"
+    },
+    "jungian_archetype": "命运的轮回",
+    "shadow_aspect": "将个人选择的后果归咎于命运"
+  },
+  {
+    "id": 11, "name": "正义", "name_en": "Justice", "arcana": "major", "element": "air", "number": 11,
+    "description": "公平，因果",
+    "rws_symbolism": {
+      "dominant_colors": ["红色（行动/裁决）", "灰色（客观中立）", "紫色点缀（权威）"],
+      "key_symbols": ["天平（因果的精密衡量）", "双刃剑（真相的切割力量）", "灰色帷幕（法律的庄严）", "方冠（理性的秩序）"],
+      "figure_gaze": "正视前方，不偏不倚",
+      "landscape": "法庭般的庄严空间"
+    },
+    "upright_core": "因果法则的执行、客观公正的审视、重大决策需要理性主导、承担行为的后果",
+    "reversed_modes": {
+      "blocked": "逃避应有的责任或拒绝面对行为的后果",
+      "overactive": "过度审判自己或他人，不留余地的苛责",
+      "internalized": "心知何为正确但不敢付诸实践"
+    },
+    "jungian_archetype": "审判者与公正原型",
+    "shadow_aspect": "以正义之名行偏见之实"
+  },
+  {
+    "id": 12, "name": "倒吊人", "name_en": "The Hanged Man", "arcana": "major", "element": "water", "number": 12,
+    "description": "牺牲，新视角",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色（被动接受）", "黄色光环（启示/觉醒）", "红色裤子（仍有行动力）"],
+      "key_symbols": ["倒悬姿态（主动选择的全新视角）", "T型树（生命树/自然法则）", "头部光环（悬挂中获得的启示）", "交叉双腿（数字4/物质世界的暂停）"],
+      "figure_gaze": "表情平静甚至愉悦",
+      "landscape": "悬挂于活的树木上"
+    },
+    "upright_core": "主动暂停与自愿牺牲、颠覆视角获得全新认知、接受当下的无力感以换取成长、灵性上的洗礼",
+    "reversed_modes": {
+      "blocked": "抗拒必要的暂停，焦虑于无法行动的现状",
+      "overactive": "无意义的自我牺牲或殉道心态",
+      "internalized": "已获得新视角但恐惧改变而选择维持现状"
+    },
+    "jungian_archetype": "死亡与重生前的悬挂状态",
+    "shadow_aspect": "将被动无力美化为灵性牺牲"
+  },
+  {
+    "id": 13, "name": "死神", "name_en": "Death", "arcana": "major", "element": "water", "number": 13,
+    "description": "结束，深刻转变",
+    "rws_symbolism": {
+      "dominant_colors": ["黑色（终结/未知）", "白色玫瑰旗（纯净的重生）", "灰色（过渡状态）"],
+      "key_symbols": ["骑马骷髅（不可阻挡的转变力量）", "白玫瑰旗（死亡中蕴含新生）", "倒下的国王（世俗权力在转变面前无效）", "远方日出（终结后的黎明）"],
+      "figure_gaze": "面向前方，不可阻挡",
+      "landscape": "河流岸边，远方太阳在双塔间升起"
+    },
+    "upright_core": "不可逆的终结与深刻转变、旧模式的死亡为新生腾出空间、放手的必要性、彻底的蜕变",
+    "reversed_modes": {
+      "blocked": "精神上拒绝放手，紧抓已经死去的事物不放",
+      "overactive": "过于激进地切断一切，不给任何事物缓冲",
+      "internalized": "知道某些事已经结束但无法在行为上放手"
+    },
+    "jungian_archetype": "死亡-重生原型（阴影整合的必经之路）",
+    "shadow_aspect": "恐惧一切形式的改变与结束"
+  },
+  {
+    "id": 14, "name": "节制", "name_en": "Temperance", "arcana": "major", "element": "fire", "number": 14,
+    "description": "平衡，和谐",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色/红色混合（物质与精神的调和）", "金色（炼金术的完成）", "白色（纯化）"],
+      "key_symbols": ["双杯之间流动的水（对立面的调和）", "一脚在水一脚在陆（意识与潜意识的桥梁）", "伊利斯花（纯化与希望）", "日落山路（通往整合的旅程）"],
+      "figure_gaze": "专注于调和过程",
+      "landscape": "水陆交接处，通向远方高山的路"
+    },
+    "upright_core": "对立面的整合与调和、耐心的炼金过程、中道与节制、长期视野的缓慢但扎实的进展",
+    "reversed_modes": {
+      "blocked": "无法调和内在的矛盾力量，陷入极端",
+      "overactive": "过度压制欲望以追求和谐的假象",
+      "internalized": "理解平衡的重要性但行为上仍走极端"
+    },
+    "jungian_archetype": "炼金术师（对立面的统一者）",
+    "shadow_aspect": "以中庸为名逃避必要的立场表达"
+  },
+  {
+    "id": 15, "name": "恶魔", "name_en": "The Devil", "arcana": "major", "element": "earth", "number": 15,
+    "description": "束缚，阴影整合",
+    "rws_symbolism": {
+      "dominant_colors": ["黑色（阴暗面/潜意识）", "橙色火焰（被困住的激情）"],
+      "key_symbols": ["倒五角星（灵性被物质挟持）", "锁链松弛（束缚是自选的）", "山羊角（被压抑的本能与欲望）", "裸体双人（亚当夏娃的堕落版）"],
+      "figure_gaze": "直面观者，挑衅性的",
+      "landscape": "黑暗的深渊"
+    },
+    "upright_core": "共生依赖与心理束缚、被压抑的阴暗面浮出水面、自我设限的模式识别、物质执念或瘾性行为",
+    "reversed_modes": {
+      "blocked": "看不到自己身上的锁链，否认成瘾或依赖模式的存在",
+      "overactive": "过度沉溺于阴暗面，拒绝走出destructive pattern",
+      "internalized": "已意识到束缚的存在并开始内在的挣脱过程"
+    },
+    "jungian_archetype": "阴影原型（Shadow）",
+    "shadow_aspect": "投射——将自己的阴暗面投射到外部诱惑上"
+  },
+  {
+    "id": 16, "name": "塔", "name_en": "The Tower", "arcana": "major", "element": "fire", "number": 16,
+    "description": "突变，结构崩塌",
+    "rws_symbolism": {
+      "dominant_colors": ["黑色（灾难）", "红色/橙色火焰（破坏力量）", "灰色（废墟）"],
+      "key_symbols": ["闪电（不可抗力的天启）", "坠落的人（从虚假高处跌落）", "皇冠被击落（世俗权力的崩塌）", "22滴火焰（希伯来字母/神圣干预）"],
+      "figure_gaze": "坠落中的人物",
+      "landscape": "黑暗天空中的孤立高塔"
+    },
+    "upright_core": "突如其来的剧变与真相揭示、建立在虚假基础上的结构崩塌、必要的破坏为重建清场、被迫面对一直回避的真相",
+    "reversed_modes": {
+      "blocked": "预感到灾变将至但拒绝提前准备或调整",
+      "overactive": "主动制造混乱或不必要地摧毁稳定的事物",
+      "internalized": "内在的信念体系已经崩塌但外表维持着假象"
+    },
+    "jungian_archetype": "自我膨胀的毁灭与净化",
+    "shadow_aspect": "以破坏为乐，混淆必要的变革与无意义的破坏"
+  },
+  {
+    "id": 17, "name": "星星", "name_en": "The Star", "arcana": "major", "element": "air", "number": 17,
+    "description": "希望，灵感",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色（灵性宁静）", "黄色星光（希望与指引）", "绿色/自然色"],
+      "key_symbols": ["八角星（宇宙秩序与和谐）", "双壶浇灌（回馈大地与潜意识的连接）", "赤裸身体（脆弱中的真实）", "朱鹮鸟（知识之神透特的象征）"],
+      "figure_gaze": "低头关注水流，姿态敞开",
+      "landscape": "开阔的自然中，临水而立"
+    },
+    "upright_core": "劫后余生的希望之光、灵感与创意的涌入、脆弱中展现真实自我、与宇宙秩序重新对齐",
+    "reversed_modes": {
+      "blocked": "失去信心，看不到黑暗尽头的光亮",
+      "overactive": "不切实际的乐观主义，忽视现实中仍需修补的裂缝",
+      "internalized": "内心深处保有希望但不敢表达或追随它"
+    },
+    "jungian_archetype": "星辰之子（灾后重生的灵魂）",
+    "shadow_aspect": "以虚假的希望麻痹自己，回避必要的疗愈工作"
+  },
+  {
+    "id": 18, "name": "月亮", "name_en": "The Moon", "arcana": "major", "element": "water", "number": 18,
+    "description": "幻觉，潜意识",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色/灰色（夜晚/不确定性）", "黄色月光（扭曲的感知）"],
+      "key_symbols": ["满月中的侧脸（意识与潜意识的交界）", "狼与狗（野性本能与驯化本能）", "龙虾/螃蟹（从潜意识深处爬出的原始恐惧）", "双塔（通往未知的门户）"],
+      "figure_gaze": "无明确人物",
+      "landscape": "月光下的池塘与曲折小路"
+    },
+    "upright_core": "幻觉与投射的辨识、潜意识恐惧浮出水面、直觉力增强但可能被扭曲、情感上的不确定与迷雾",
+    "reversed_modes": {
+      "blocked": "压抑潜意识的信号，拒绝面对内在的恐惧",
+      "overactive": "被幻觉和恐惧完全淹没，无法区分现实与想象",
+      "internalized": "深知某些感知是投射但不知如何解除"
+    },
+    "jungian_archetype": "集体潜意识的大门",
+    "shadow_aspect": "将自己的恐惧投射到他人身上"
+  },
+  {
+    "id": 19, "name": "太阳", "name_en": "The Sun", "arcana": "major", "element": "fire", "number": 19,
+    "description": "成功，喜悦",
+    "rws_symbolism": {
+      "dominant_colors": ["黄色/金色（光明/喜悦/清晰）", "白色（纯真）"],
+      "key_symbols": ["光芒四射的太阳（全然的意识觉醒）", "向日葵（追随光明生长）", "赤裸的孩童（回归纯真与无畏）", "白马（纯化的行动力）"],
+      "figure_gaze": "孩子张开双臂，面向光明",
+      "landscape": "明亮的花园，围墙之内的安全地带"
+    },
+    "upright_core": "光明的成功与成就、真相大白的清晰时刻、活力与自信的回归、纯真的快乐与对生命的庆祝",
+    "reversed_modes": {
+      "blocked": "乐观被乌云遮蔽，暂时看不到光的方向",
+      "overactive": "过度膨胀的自信或回避阴暗面的强制乐观",
+      "internalized": "内在充满快乐和满足但不敢外在展现"
+    },
+    "jungian_archetype": "永恒之子/神圣孩童",
+    "shadow_aspect": "以快乐的面具回避需要处理的深层议题"
+  },
+  {
+    "id": 20, "name": "审判", "name_en": "Judgement", "arcana": "major", "element": "fire", "number": 20,
+    "description": "觉醒，重生",
+    "rws_symbolism": {
+      "dominant_colors": ["红色十字旗（更高使命的召唤）", "灰色/蓝色（过渡/灵性）"],
+      "key_symbols": ["天使加百列的号角（受到高我的召唤）", "从棺材中复活的人（从旧我中觉醒）", "山脉背景（更高的视角）", "三代人同时复活（业力的清算跨越过去/现在/未来）"],
+      "figure_gaze": "复活者仰望天使",
+      "landscape": "大海上方，天使在云中"
+    },
+    "upright_core": "灵魂层面的觉醒与召唤、与更高使命的对齐、自我审视与清算过去、重大的人生重新开始",
+    "reversed_modes": {
+      "blocked": "忽略内在觉醒的召唤，继续旧有模式",
+      "overactive": "过度自我审判导致的瘫痪性内疚",
+      "internalized": "已完成内在清算但尚未外化为行动"
+    },
+    "jungian_archetype": "重生与个体化进程的里程碑",
+    "shadow_aspect": "以审判他人逃避自我审视"
+  },
+  {
+    "id": 21, "name": "世界", "name_en": "The World", "arcana": "major", "element": "earth", "number": 21,
+    "description": "完成，圆满",
+    "rws_symbolism": {
+      "dominant_colors": ["蓝色（宇宙/灵性存在）", "绿色月桂花环（胜利与完成）", "紫色丝带（灵性圆满）"],
+      "key_symbols": ["椭圆花环（宇宙子宫/完整的循环）", "四角守护兽（四元素的完美平衡）", "舞动的人物（在整合中自由舞蹈）", "双权杖（行动力与接受力的统一）"],
+      "figure_gaze": "舞动中回望过去",
+      "landscape": "开放的宇宙空间"
+    },
+    "upright_core": "一个重大周期的圆满完成、四元素的完美整合与平衡、世界性的视野与成就感、准备开始下一个更高的循环",
+    "reversed_modes": {
+      "blocked": "接近完成但在最后关头退缩，功亏一篑",
+      "overactive": "强迫式地追求完美结局而牺牲过程",
+      "internalized": "内在已达到圆满但缺乏外在的仪式感或认可"
+    },
+    "jungian_archetype": "自性（Self）——个体化旅程的完成",
+    "shadow_aspect": "停留在成就中不愿开始新的循环"
+  },
+  {"id": 22, "name": "权杖A", "name_en": "Ace of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 1, "description": "新的灵感火种", "upright_core": "创造力的火种点燃、新项目/冒险的起点、强烈的行动冲动", "reversed_modes": {"blocked": "创意被压制，缺乏激情和动力", "overactive": "想法过多但无法聚焦执行", "internalized": "内心有强烈的冲动但害怕开始"}},
+  {"id": 23, "name": "权杖二", "name_en": "Two of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 2, "description": "规划与远见", "upright_core": "长远规划、扩展视野、面临两条道路的权衡", "reversed_modes": {"blocked": "害怕未知而不敢迈出舒适区", "overactive": "过度计划而不行动", "internalized": "心中有宏大蓝图但不敢分享"}},
+  {"id": 24, "name": "权杖三", "name_en": "Three of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 3, "description": "拓展与等待", "upright_core": "计划已启动，等待成果归来、视野的扩展、商贸与合作", "reversed_modes": {"blocked": "扩展受阻，回报延迟", "overactive": "同时扩展太多方向导致资源分散", "internalized": "满怀期待但不敢表露"}},
+  {"id": 25, "name": "权杖四", "name_en": "Four of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 4, "description": "庆祝与稳定", "upright_core": "阶段性的庆祝与认可、家庭和谐、建立稳固的基础", "reversed_modes": {"blocked": "缺乏里程碑的认可感，成就被忽视", "overactive": "过度庆祝而忽视仍需努力的部分", "internalized": "内心感到满足但不习惯庆祝自己"}},
+  {"id": 26, "name": "权杖五", "name_en": "Five of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 5, "description": "竞争与冲突", "upright_core": "良性竞争或意见冲突、多方角力、通过摩擦成长", "reversed_modes": {"blocked": "回避必要的冲突和竞争", "overactive": "为争斗而争斗，内耗严重", "internalized": "内心充满矛盾但外表平静"}},
+  {"id": 27, "name": "权杖六", "name_en": "Six of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 6, "description": "胜利与荣耀", "upright_core": "公开的认可与胜利、信心高涨、领导力的确立", "reversed_modes": {"blocked": "成功不被认可或被贬低", "overactive": "过度追求外在认可和虚名", "internalized": "完成了伟大工作但不愿接受赞誉"}},
+  {"id": 28, "name": "权杖七", "name_en": "Seven of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 7, "description": "坚守立场", "upright_core": "面对挑战坚守信念、捍卫自己的领地、以一敌多的勇气", "reversed_modes": {"blocked": "在压力下放弃立场", "overactive": "过度防御，对一切挑战都视为攻击", "internalized": "心中立场坚定但不敢公开表达"}},
+  {"id": 29, "name": "权杖八", "name_en": "Eight of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 8, "description": "高速推进", "upright_core": "事态快速发展，信息和行动高速流转、势不可挡的前进", "reversed_modes": {"blocked": "延迟和停滞，被迫等待", "overactive": "一切同时发生导致无法掌控", "internalized": "内心焦急但外部进展缓慢"}},
+  {"id": 30, "name": "权杖九", "name_en": "Nine of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 9, "description": "坚韧与警戒", "upright_core": "战斗后的疲惫但不放弃、最后的坚持、经验带来的警觉", "reversed_modes": {"blocked": "精力耗竭导致无法继续", "overactive": "过度防备导致无法信任任何人", "internalized": "外表坚强但内心极度疲惫"}},
+  {"id": 31, "name": "权杖十", "name_en": "Ten of Wands", "arcana": "minor", "suit": "wands", "element": "fire", "number": 10, "description": "重负与责任", "upright_core": "承担过多责任的压力、独自扛起所有重担、接近目标但负荷极重", "reversed_modes": {"blocked": "无法卸下任何责任，走向崩溃", "overactive": "主动揽下不属于自己的负担", "internalized": "外表从容但被责任压得喘不过气"}},
+  {"id": 32, "name": "权杖侍从", "name_en": "Page of Wands", "arcana": "court", "suit": "wands", "element": "fire", "number": 11, "description": "冒险精神的年轻使者", "upright_core": "新想法的萌芽、冒险精神被激活、充满好奇心的探索", "reversed_modes": {"blocked": "创意受挫，热情被打击", "overactive": "注意力分散，三分钟热度", "internalized": "充满创意但不敢付诸行动"}},
+  {"id": 33, "name": "权杖骑士", "name_en": "Knight of Wands", "arcana": "court", "suit": "wands", "element": "fire", "number": 12, "description": "冲劲十足的行动者", "upright_core": "充满激情的行动力、冒险与探索、大胆追求目标", "reversed_modes": {"blocked": "行动力受阻，受困于现实", "overactive": "鲁莽冲动、不考虑后果", "internalized": "渴望冒险但被恐惧束缚"}},
+  {"id": 34, "name": "权杖王后", "name_en": "Queen of Wands", "arcana": "court", "suit": "wands", "element": "fire", "number": 13, "description": "自信与魅力的化身", "upright_core": "自信与魅力、社交能力出色、温暖的领导力与感染力", "reversed_modes": {"blocked": "自信心严重受损", "overactive": "过度控制或嫉妒心强", "internalized": "拥有巨大魅力但不愿展示"}},
+  {"id": 35, "name": "权杖国王", "name_en": "King of Wands", "arcana": "court", "suit": "wands", "element": "fire", "number": 14, "description": "远见卓识的领袖", "upright_core": "远见卓识的领导力、大胆的战略决策、自然权威与魅力", "reversed_modes": {"blocked": "领导力无法发挥", "overactive": "独断专行、急躁暴戾", "internalized": "具备领袖气质但回避领导角色"}},
+
+  {"id": 36, "name": "圣杯A", "name_en": "Ace of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 1, "description": "情感的新源泉", "upright_core": "新的情感连接或爱的开始、心灵的敞开、直觉力的涌现", "reversed_modes": {"blocked": "情感封闭，拒绝接受新的感情", "overactive": "情感泛滥，过度投入", "internalized": "内心充满爱但不知如何表达"}},
+  {"id": 37, "name": "圣杯二", "name_en": "Two of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 2, "description": "伙伴与平等连接", "upright_core": "平等的伙伴关系、深层连接的建立、相互理解与尊重", "reversed_modes": {"blocked": "关系失衡或断裂", "overactive": "过度依赖对方", "internalized": "渴望连接但害怕亲密"}},
+  {"id": 38, "name": "圣杯三", "name_en": "Three of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 3, "description": "社交与庆祝", "upright_core": "友情的庆祝、社交活动的愉悦、创造性的合作", "reversed_modes": {"blocked": "社交孤立或友谊破裂", "overactive": "过度社交导致忽视个人需求", "internalized": "内心渴望归属但表面疏离"}},
+  {"id": 39, "name": "圣杯四", "name_en": "Four of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 4, "description": "倦怠与冷漠", "upright_core": "情感倦怠与冷漠、对现有机会的视而不见、内在的不满足感", "reversed_modes": {"blocked": "麻木到无法感受任何情绪", "overactive": "极度挑剔，拒绝所有不完美的选择", "internalized": "正在进行深层的自我反思"}},
+  {"id": 40, "name": "圣杯五", "name_en": "Five of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 5, "description": "失落与哀悼", "upright_core": "失去与哀悼、专注于洒落的杯子而忽视仍存的两杯、悔恨与遗憾", "reversed_modes": {"blocked": "无法开始哀悼的过程", "overactive": "沉溺于悲伤不愿前行", "internalized": "开始接受失去并默默转向剩余的希望"}},
+  {"id": 41, "name": "圣杯六", "name_en": "Six of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 6, "description": "回忆与纯真", "upright_core": "童年回忆或旧日情感的回归、怀旧与纯真、来自过去的礼物", "reversed_modes": {"blocked": "无法放下过去，活在回忆中", "overactive": "过度理想化过去而逃避当下", "internalized": "内心渴望回到更纯真的状态"}},
+  {"id": 42, "name": "圣杯七", "name_en": "Seven of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 7, "description": "幻想与选择", "upright_core": "过多的幻想与选择导致迷失、白日梦与不切实际的期望、需要辨别真实与幻影", "reversed_modes": {"blocked": "缺乏想象力或梦想", "overactive": "完全沉浸在幻想中脱离现实", "internalized": "已开始分辨哪些是真实可行的"}},
+  {"id": 43, "name": "圣杯八", "name_en": "Eight of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 8, "description": "离别与追寻", "upright_core": "主动离开不再满足的情境、寻找更深层的意义、勇敢的放手", "reversed_modes": {"blocked": "知道应该离开但无法迈步", "overactive": "逃避式地不断离开每段关系", "internalized": "心已远离但身体仍停留原地"}},
+  {"id": 44, "name": "圣杯九", "name_en": "Nine of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 9, "description": "满足与愿望达成", "upright_core": "情感上的满足感、愿望实现、对生活的知足与享受", "reversed_modes": {"blocked": "得到了想要的但仍不满足", "overactive": "自满到停止成长", "internalized": "内在满足但对外展示谦虚或不配得感"}},
+  {"id": 45, "name": "圣杯十", "name_en": "Ten of Cups", "arcana": "minor", "suit": "cups", "element": "water", "number": 10, "description": "家庭幸福与圆满", "upright_core": "情感关系的圆满和谐、家庭幸福、长久的情感满足", "reversed_modes": {"blocked": "家庭或关系中的不和", "overactive": "过度依赖家庭而忽视个人成长", "internalized": "表面和谐但内心有未说出的不满"}},
+  {"id": 46, "name": "圣杯侍从", "name_en": "Page of Cups", "arcana": "court", "suit": "cups", "element": "water", "number": 11, "description": "情感的小信使", "upright_core": "情感上的新消息或新开始、直觉力的萌芽、创意灵感", "reversed_modes": {"blocked": "情感上的不成熟或消息被延迟", "overactive": "过度敏感、情绪化", "internalized": "丰富的内心世界但不善表达"}},
+  {"id": 47, "name": "圣杯骑士", "name_en": "Knight of Cups", "arcana": "court", "suit": "cups", "element": "water", "number": 12, "description": "浪漫的追求者", "upright_core": "浪漫的追求、情感上的邀约、以心为导向的行动", "reversed_modes": {"blocked": "情感表达受阻", "overactive": "过度浪漫脱离现实", "internalized": "内心浪漫但害怕表白"}},
+  {"id": 48, "name": "圣杯王后", "name_en": "Queen of Cups", "arcana": "court", "suit": "cups", "element": "water", "number": 13, "description": "深邃的共情者", "upright_core": "深层的共情能力、情感智慧与直觉、给予无条件的情感支持", "reversed_modes": {"blocked": "情感封闭或共依赖", "overactive": "被他人情绪淹没，失去边界", "internalized": "拥有强大直觉但不信任自己的感受"}},
+  {"id": 49, "name": "圣杯国王", "name_en": "King of Cups", "arcana": "court", "suit": "cups", "element": "water", "number": 14, "description": "情感的掌控者", "upright_core": "情感成熟与掌控、在波涛中保持冷静、用智慧引导情感", "reversed_modes": {"blocked": "情感压抑到极点", "overactive": "以情感操控他人", "internalized": "内心波涛汹涌但外表平静如水"}},
+
+  {"id": 50, "name": "宝剑A", "name_en": "Ace of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 1, "description": "真相的力量", "upright_core": "思维上的突破、真相的揭示、新的清晰认知", "reversed_modes": {"blocked": "思维混乱，无法看清真相", "overactive": "过度批判或言语伤人", "internalized": "洞见已形成但不敢说出"}},
+  {"id": 51, "name": "宝剑二", "name_en": "Two of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 2, "description": "僵持与抉择", "upright_core": "决策的僵局、蒙蔽双眼回避真相、两难抉择中的暂时平衡", "reversed_modes": {"blocked": "信息过载导致完全无法决策", "overactive": "强迫自己快速做决定", "internalized": "心中已有答案但不愿面对"}},
+  {"id": 52, "name": "宝剑三", "name_en": "Three of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 3, "description": "心碎与真相", "upright_core": "心碎的痛苦、真相带来的伤害、必要的情感清算", "reversed_modes": {"blocked": "压抑悲伤拒绝哀悼", "overactive": "反复揭开旧伤口", "internalized": "开始疗愈的内在过程"}},
+  {"id": 53, "name": "宝剑四", "name_en": "Four of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 4, "description": "休整与恢复", "upright_core": "强制休息与恢复、退出战场充电、冥想与精神修复", "reversed_modes": {"blocked": "无法停下来休息", "overactive": "逃避现实的过度休眠", "internalized": "身体在休息但精神仍在高速运转"}},
+  {"id": 54, "name": "宝剑五", "name_en": "Five of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 5, "description": "赢了战斗输了关系", "upright_core": "赢了争论但失去了关系、得不偿失的胜利、冲突后的孤立", "reversed_modes": {"blocked": "无力对抗不公正", "overactive": "为赢而赢不计代价", "internalized": "意识到和解的必要性"}},
+  {"id": 55, "name": "宝剑六", "name_en": "Six of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 6, "description": "过渡与疗愈", "upright_core": "离开困境走向平静、过渡期、带着伤痕前行但方向正确", "reversed_modes": {"blocked": "无法离开有害的处境", "overactive": "逃避而非面对问题", "internalized": "心理上已开始疗愈"}},
+  {"id": 56, "name": "宝剑七", "name_en": "Seven of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 7, "description": "策略与隐秘", "upright_core": "策略性行动、不完全的坦诚、绕过正面冲突的智取", "reversed_modes": {"blocked": "无法制定有效策略", "overactive": "过度算计或欺骗", "internalized": "内心的不诚实正在侵蚀自己"}},
+  {"id": 57, "name": "宝剑八", "name_en": "Eight of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 8, "description": "自我困囚", "upright_core": "被自己的思维模式困住、自我限制的信念、看似无出路实则可以走出", "reversed_modes": {"blocked": "完全看不到束缚是自己给的", "overactive": "obsessively分析困境但不行动", "internalized": "开始意识到限制是自我施加的"}},
+  {"id": 58, "name": "宝剑九", "name_en": "Nine of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 9, "description": "焦虑与噩梦", "upright_core": "深夜的焦虑与自我折磨、灾难化思维、恐惧吞噬理性", "reversed_modes": {"blocked": "压抑焦虑到身体出现症状", "overactive": "焦虑完全失控，恐慌发作", "internalized": "开始学会与焦虑共处"}},
+  {"id": 59, "name": "宝剑十", "name_en": "Ten of Swords", "arcana": "minor", "suit": "swords", "element": "air", "number": 10, "description": "彻底的终结", "upright_core": "已经触底的终极终结、背叛或彻底的失败、但最坏的已经过去", "reversed_modes": {"blocked": "拒绝承认事情已完全结束", "overactive": "将每次挫败都灾难化", "internalized": "接受了触底的现实，开始酝酿重生"}},
+  {"id": 60, "name": "宝剑侍从", "name_en": "Page of Swords", "arcana": "court", "suit": "swords", "element": "air", "number": 11, "description": "好奇的观察者", "upright_core": "好奇心与求知欲、新的想法和信息、机敏的观察", "reversed_modes": {"blocked": "思维受限或缺乏好奇心", "overactive": "八卦或散布谣言", "internalized": "心思敏锐但不敢发言"}},
+  {"id": 61, "name": "宝剑骑士", "name_en": "Knight of Swords", "arcana": "court", "suit": "swords", "element": "air", "number": 12, "description": "果断的突击者", "upright_core": "坚定果断的行动、以智慧快速解决问题、冲锋陷阵", "reversed_modes": {"blocked": "犹豫不决，错失时机", "overactive": "不顾后果的冲动行事", "internalized": "有明确方向但被恐惧拖慢"}},
+  {"id": 62, "name": "宝剑王后", "name_en": "Queen of Swords", "arcana": "court", "suit": "swords", "element": "air", "number": 13, "description": "清醒的真相守护者", "upright_core": "清醒独立的判断力、看透表象的智慧、理性地设立边界", "reversed_modes": {"blocked": "失去客观判断力", "overactive": "过度冷酷、以理智压制情感", "internalized": "洞察真相但选择沉默"}},
+  {"id": 63, "name": "宝剑国王", "name_en": "King of Swords", "arcana": "court", "suit": "swords", "element": "air", "number": 14, "description": "权威的裁决者", "upright_core": "公正而明智的判断力、以清晰逻辑做决策、知识权威", "reversed_modes": {"blocked": "权力真空或判断失误", "overactive": "以理性作为武器碾压他人", "internalized": "具备裁决能力但回避权威位置"}},
+
+  {"id": 64, "name": "星币A", "name_en": "Ace of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 1, "description": "物质世界的新机遇", "upright_core": "新的财务机会或物质资源、实际的开始、健康与身体层面的新起点", "reversed_modes": {"blocked": "错失物质机遇或财务窘迫", "overactive": "过度追求物质而忽视精神", "internalized": "有赚钱的想法但未落实"}},
+  {"id": 65, "name": "星币二", "name_en": "Two of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 2, "description": "多任务平衡", "upright_core": "在多个事务间灵活周旋、适应力、资源的动态分配", "reversed_modes": {"blocked": "无法兼顾，重要事情被忽略", "overactive": "把自己逼得太紧", "internalized": "看起来轻松实则压力巨大"}},
+  {"id": 66, "name": "星币三", "name_en": "Three of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 3, "description": "团队合作与精进", "upright_core": "专业技能的精进、团队协作、工作获得认可", "reversed_modes": {"blocked": "合作受阻或技能不被认可", "overactive": "过度追求完美导致项目延迟", "internalized": "有才华但缺乏展示的平台"}},
+  {"id": 67, "name": "星币四", "name_en": "Four of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 4, "description": "控制与囤积", "upright_core": "对物质资源的紧握与控制、安全感来自占有、保守的理财观", "reversed_modes": {"blocked": "失控的挥霍或仍无法释怀", "overactive": "极端的吝啬和控制", "internalized": "内心深处的匮乏感驱动着囤积行为"}},
+  {"id": 68, "name": "星币五", "name_en": "Five of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 5, "description": "困顿与求助", "upright_core": "物质或精神上的匮乏感、被排斥在外、但门内的光暗示帮助近在咫尺", "reversed_modes": {"blocked": "完全看不到可用的帮助", "overactive": "过度认同受害者角色", "internalized": "开始看到走出困境的门路"}},
+  {"id": 69, "name": "星币六", "name_en": "Six of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 6, "description": "给予与接受", "upright_core": "慷慨的给予或谦卑的接受、资源的分配与公平、施恩与受恩", "reversed_modes": {"blocked": "不愿请求帮助或资源被不公分配", "overactive": "通过施舍控制他人", "internalized": "有能力帮助但在犹豫"}},
+  {"id": 70, "name": "星币七", "name_en": "Seven of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 7, "description": "评估与耐心", "upright_core": "评估长期投入的成果、耐心等待收获、审视方向是否正确", "reversed_modes": {"blocked": "对缓慢的进展失去耐心", "overactive": "不断更换方向无法坚持", "internalized": "在内心默默质疑自己的付出是否值得"}},
+  {"id": 71, "name": "星币八", "name_en": "Eight of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 8, "description": "匠心与专注", "upright_core": "专注技能打磨的匠心精神、勤勉工作、刻意练习带来的精进", "reversed_modes": {"blocked": "工作变成机械重复失去意义", "overactive": "工作狂，忽视生活其他方面", "internalized": "知道需要精进但缺乏动力开始"}},
+  {"id": 72, "name": "星币九", "name_en": "Nine of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 9, "description": "独立与丰盈", "upright_core": "通过自身努力获得的物质独立与优雅生活、自给自足、成熟的独立", "reversed_modes": {"blocked": "经济独立受威胁", "overactive": "过度追求独立而拒绝亲密关系", "internalized": "拥有丰盈但体验不到满足感"}},
+  {"id": 73, "name": "星币十", "name_en": "Ten of Pentacles", "arcana": "minor", "suit": "pentacles", "element": "earth", "number": 10, "description": "家族财富与传承", "upright_core": "家族精神或物质遗产、长期稳定的繁荣、世代传承的价值", "reversed_modes": {"blocked": "家庭纷争尤其围绕金钱或遗产", "overactive": "过度依赖家族资源而失去独立性", "internalized": "对家族期望的内在冲突"}},
+  {"id": 74, "name": "星币侍从", "name_en": "Page of Pentacles", "arcana": "court", "suit": "pentacles", "element": "earth", "number": 11, "description": "勤学的新手", "upright_core": "学习新技能的热忱、踏实的开始、对知识的渴望", "reversed_modes": {"blocked": "学习受阻或缺乏实际机会", "overactive": "只学不做的理论家", "internalized": "渴望学习但缺乏自信开始"}},
+  {"id": 75, "name": "星币骑士", "name_en": "Knight of Pentacles", "arcana": "court", "suit": "pentacles", "element": "earth", "number": 12, "description": "可靠的执行者", "upright_core": "稳健可靠的执行力、耐心与毅力、按部就班达成目标", "reversed_modes": {"blocked": "停滞不前或过度保守", "overactive": "死板僵化、不知变通", "internalized": "有计划但被完美主义阻碍行动"}},
+  {"id": 76, "name": "星币王后", "name_en": "Queen of Pentacles", "arcana": "court", "suit": "pentacles", "element": "earth", "number": 13, "description": "务实的滋养者", "upright_core": "务实的照顾与滋养、财务管理智慧、自然与身体的疗愈力", "reversed_modes": {"blocked": "自我照顾严重不足", "overactive": "过度保护或物质控制", "internalized": "擅长照顾他人但忽视自己"}},
+  {"id": 77, "name": "星币国王", "name_en": "King of Pentacles", "arcana": "court", "suit": "pentacles", "element": "earth", "number": 14, "description": "物质世界的掌舵者", "upright_core": "财务成功与物质安全、商业头脑与战略眼光、慷慨且稳重", "reversed_modes": {"blocked": "财务危机或权力丧失", "overactive": "贪婪或拜金主义", "internalized": "有商业才能但缺乏施展的平台"}}
+]

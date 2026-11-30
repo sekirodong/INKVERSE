@@ -1,0 +1,25 @@
+title = "AstrBot Playbook gitleaks config"
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Skip local gitignored runtime/env/vendor directories, test fixtures, and templates."
+paths = [
+  '''tests/.*''',
+  '''AstrBot/tests/.*''',
+  '''.*/__tests__/.*''',
+  '''artifacts/.*''',
+  '''.*\.example''',
+  '''.*\.template''',
+  '''\.venv/.*''',
+  '''node_modules/.*''',
+  '''.*/node_modules/.*''',
+  '''.*/dist/.*''',
+  '''.*/dist-mobile/.*''',
+  '''Astrbot_data/.*''',
+  '''deploy/.*''',
+  '''astryx/.*''',
+  '''23900282_www\.astryx\.top_nginx/.*''',
+  '''AstrBot/docs/.*''',
+  '''(^|.*/)\.env($|\.(local|development|production|staging)$)''',
+]

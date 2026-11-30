@@ -1,0 +1,10 @@
+{
+  "approved_by": "sekirodong",
+  "timestamp": "2026-11-30T20:15:16+08:00",
+  "scope": [
+    "AstrBot/app/routes/payment.py (remove secret debug log SEC-013 & use hmac.compare_digest)",
+    "AstrBot/requirements-base.txt (upgrade Flask and Flask-CORS for DEP-001 OSV advisories)",
+    "Initial open-source commit and push to https://github.com/sekirodong/INKVERSE.git"
+  ],
+  "status": "approved"
+}

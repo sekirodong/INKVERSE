@@ -1,0 +1,21 @@
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+exclude = [
+    "artifacts",
+    ".venv",
+    "automation/bin",
+    "AstrBot/migrations",
+    "AstrBotUI",
+    "Astrbot_data",
+    "deploy",
+    "scripts",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

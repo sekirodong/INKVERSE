@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# SSL Certificates (重要：不要提交证书文件)
+ssl/*.crt
+ssl/*.key
+ssl/*.pem
+ssl/*.p12
+ssl/*.pfx
+
+# Docker
+docker-compose.override.yml
+
+# Backup files
+*.bak
+backup_*.sql
+backup_*.rdb
+
+# Model files (太大，不要提交)
+models/
+*.bin
+*.gguf
+*.safetensors
+
+# Data directories
+D:/flaskproject_data/

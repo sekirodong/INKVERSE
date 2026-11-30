@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Mystic Tarot - Half Hidden Spread</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --accent-gold: #fbbf24;
+            --card-width: 100px;
+            --card-height: 160px;
+            --card-radius: 8px;
+        }
+
+        @media (min-width: 768px) {
+            :root {
+                --card-width: 140px;
+                --card-height: 220px;
+            }
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 50% 0%, #334155, #020617 90%);
+            color: #e2e8f0;
+            font-family: 'Cinzel', serif;
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        #ui-layer {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 2000;
+        }
+
+        button {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid var(--accent-gold);
+            color: var(--accent-gold);
+            padding: 10px 24px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+
+        button:hover {
+            background: var(--accent-gold);
+            color: var(--bg-color);
+            box-shadow: 0 0 20px rgba(251, 191, 36, 0.6);
+            transform: translateY(-1px);
+        }
+
+        #table-area {
+            flex: 1;
+            position: relative;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px;
+            box-sizing: border-box;
+            perspective: 1000px;
+            z-index: 10;
+            pointer-events: none; 
+        }
+
+        .table-slot {
+            width: var(--card-width);
+            height: var(--card-height);
+            margin: 10px;
+            pointer-events: auto;
+        }
+
+        #fan-container {
+            position: fixed; 
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            touch-action: none;
+            z-index: 20;
+            perspective: 1000px; 
+            perspective-origin: 50% 30%; 
+            pointer-events: none; 
+        }
+
+        .card {
+            position: absolute;
+            width: var(--card-width);
+            height: var(--card-height);
+            border-radius: var(--card-radius);
+            transform-style: preserve-3d;
+            will-change: transform;
+            box-shadow: -8px 0 15px rgba(0,0,0,0.5); 
+            pointer-events: auto; 
+            cursor: grab;
+        }
+
+        .card:active {
+            cursor: grabbing;
+        }
+        
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+            border-radius: var(--card-radius);
+        }
+
+        .card.flipped .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: var(--card-radius);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .card-back {
+            background-color: #1e1b4b; 
+            background-image: radial-gradient(circle at 50% 50%, #4c1d95 0%, #1e1b4b 100%);
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.8);
+            border: 1px solid #7c3aed;
+        }
+        
+        .card-back::after {
+            content: '';
+            position: absolute;
+            top: 6px; left: 6px; right: 6px; bottom: 6px;
+            border: 2px double rgba(251, 191, 36, 0.4); 
+            border-radius: 4px;
+        }
+
+        .card-front {
+            background: #fffbeb;
+            color: #451a03;
+            transform: rotateY(180deg);
+            border: 3px double var(--accent-gold);
+            font-weight: bold;
+            font-size: 1.1rem;
+            flex-direction: column;
+            padding: 0;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+            gap: 0;
+            position: relative;
+        }
+
+        .card-art {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255,255,255,0.4);
+            overflow: hidden;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        
+        .card-art img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+        }
+        
+        .card-label {
+            width: 100%;
+            font-size: 0.75em;
+            text-align: center;
+            line-height: 1.3;
+            padding: 8px 6px;
+            background: rgba(255, 251, 235, 0.98);
+            backdrop-filter: blur(4px);
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            z-index: 10;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            border-top: 1px solid rgba(69, 26, 3, 0.2);
+            box-sizing: border-box;
+            min-height: 2.5em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card.active .card-back {
+            border-color: #fbbf24;
+            filter: brightness(1.4);
+            box-shadow: 0 0 25px rgba(251, 191, 36, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div id="ui-layer">
+        <button id="shuffle-btn">Reshuffle Deck</button>
+    </div>
+    <div id="table-area"></div>
+    <div id="fan-container"></div>
+<script>
+const CONFIG = {
+    cardCount: 78,
+    fanRadius: 550,       
+    fanYOffset: 550,
+    tiltAngle: 60,
+    friction: 0.95,       
+    dragSpeed: 0.15,      
+    clickThreshold: 5
+};
+
+if (window.innerWidth < 768) {
+    CONFIG.fanRadius = 300;
+    CONFIG.fanYOffset = 300; 
+    CONFIG.tiltAngle = 55;
+}
+
+let state = {
+    cards: [],            
+    fanAngle: 0,          
+    velocity: 0,          
+    isDragging: false,
+    lastX: 0,
+    startX: 0,            
+    animating: true,
+    expansion: 1,         
+    shufflePhase: null,   
+    dealCount: 0          
+};
+
+const fanContainer = document.getElementById('fan-container');
+const tableArea = document.getElementById('table-area');
+const shuffleBtn = document.getElementById('shuffle-btn');
+
+function secureRandom() {
+    const array = new Uint32Array(1);
+    window.crypto.getRandomValues(array);
+    return array[0] / 4294967295;
+}
+
+function fisherYatesShuffle(array) {
+    let m = array.length, t, i;
+    while (m) {
+        i = Math.floor(secureRandom() * m--);
+        t = array[m];
+        array[m] = array[i];
+        array[i] = t;
+    }
+    return array;
+}
+
+async function generateDeckData() {
+    try {
+        const response = await fetch('/cards');
+        const cards = await response.json();
+        return cards.map((card, index) => {
+            const isMajor = !card.name.includes(' of ');
+            let suit = null;
+            if (!isMajor) {
+                if (card.name.includes('Wands')) suit = 'Wands';
+                else if (card.name.includes('Cups')) suit = 'Cups';
+                else if (card.name.includes('Swords')) suit = 'Swords';
+                else if (card.name.includes('Pentacles')) suit = 'Pentacles';
+            }
+            return {
+                id: index,
+                type: isMajor ? 'Major' : 'Minor',
+                name: card.name,
+                description: card.description,
+                image: card.image,
+                number: index,
+                suit: suit
+            };
+        });
+    } catch (error) {
+        console.error('Failed to load tarot cards:', error);
+        return [];
+    }
+}
+
+async function initDeck() {
+    fanContainer.innerHTML = '';
+    tableArea.innerHTML = '';
+    let deckData = await generateDeckData();
+    deckData = fisherYatesShuffle(deckData);
+    
+    // 创建所有卡牌，初始位置在屏幕中心
+    const centerX = window.innerWidth / 2;
+    const centerY = window.innerHeight / 2;
+    
+    state.cards = deckData.map((data, index) => {
+        const cardEl = document.createElement('div');
+        cardEl.className = 'card';
+        
+        // 初始位置设置在中心，不可见
+        cardEl.style.transform = `translate3d(${centerX - 70}px, ${centerY - 110}px, 0) rotateX(0deg) rotateZ(0deg)`;
+        cardEl.style.opacity = '0';
+        cardEl.style.transition = 'none';
+        
+        const inner = document.createElement('div');
+        inner.className = 'card-inner';
+        const back = document.createElement('div');
+        back.className = 'card-face card-back';
+        const front = document.createElement('div');
+        front.className = 'card-face card-front';
+        const art = document.createElement('div');
+        art.className = 'card-art';
+        if (data.image) {
+            const img = document.createElement('img');
+            img.src = data.image;
+            img.alt = data.name;
+            art.appendChild(img);
+        } else {
+            const suitIcon = data.suit === 'Cups' ? '🏆' : data.suit === 'Wands' ? '🪄' : data.suit === 'Swords' ? '⚔️' : '🪙';
+            art.innerText = data.type === 'Major' ? '🔮' : suitIcon;
+            art.style.fontSize = '3rem';
+        }
+        const label = document.createElement('div');
+        label.className = 'card-label';
+        label.innerText = data.name;
+        front.appendChild(art);
+        front.appendChild(label);
+        inner.appendChild(back);
+        inner.appendChild(front);
+        cardEl.appendChild(inner);
+        fanContainer.appendChild(cardEl);
+        cardEl.dataset.index = index;
+        return {
+            element: cardEl,
+            data: data,
+            active: true, 
+            visualIndex: index
+        };
+    });
+    state.fanAngle = 0;
+    state.velocity = 0;
+    state.shufflePhase = 'dealing';
+    state.dealCount = 0;
+}
+
+function startShuffleSequence() {
+    if (state.shufflePhase) return; 
+    state.shufflePhase = 'shuffling';
+    
+    // 收回所有已抽出的牌
+    state.cards.forEach(card => {
+        if (!card.active) {
+            card.active = true;
+            if (card.element.parentNode === document.body) {
+                fanContainer.appendChild(card.element);
+            }
+        }
+    });
+    
+    // 清空桌面区域
+    tableArea.innerHTML = '';
+    
+    // 重新洗牌
+    setTimeout(() => {
+        initDeck();
+    }, 300);
+}
+
+function handleStart(x) {
+    if (state.shufflePhase) return; 
+    state.isDragging = true;
+    state.lastX = x;
+    state.startX = x;
+    state.velocity = 0; 
+}
+
+function handleMove(x) {
+    if (!state.isDragging || state.shufflePhase) return;
+    const delta = x - state.lastX;
+    state.lastX = x;
+    state.fanAngle += (delta * CONFIG.dragSpeed);
+}
+
+function handleEnd(x) {
+    state.isDragging = false;
+}
+
+window.addEventListener('mousedown', (e) => {
+    if (state.shufflePhase) return;
+    if (e.target.closest('.card') || e.clientY > window.innerHeight * 0.5) {
+        handleStart(e.clientX);
+    }
+});
+window.addEventListener('mousemove', (e) => {
+    if (state.isDragging) {
+        handleMove(e.clientX);
+        state.velocity = (e.movementX || 0) * CONFIG.dragSpeed;
+    }
+});
+window.addEventListener('mouseup', (e) => handleEnd(e.clientX));
+window.addEventListener('touchstart', (e) => {
+    if (state.shufflePhase) return;
+    if (e.target.closest('.card') || e.touches[0].clientY > window.innerHeight * 0.5) {
+        handleStart(e.touches[0].clientX);
+    }
+});
+window.addEventListener('touchmove', (e) => {
+    if (state.isDragging) {
+        const touch = e.touches[0];
+        const movementX = touch.clientX - state.lastX; 
+        handleMove(touch.clientX);
+        state.velocity = movementX * CONFIG.dragSpeed;
+    }
+}, { passive: false });
+window.addEventListener('touchend', () => handleEnd(state.lastX));
+window.addEventListener('click', (e) => {
+    if (state.shufflePhase) return;
+    if (Math.abs(e.clientX - state.startX) > CONFIG.clickThreshold) return;
+    const cardEl = e.target.closest('.card');
+    if (!cardEl) return;
+    const index = parseInt(cardEl.dataset.index);
+    if (!isNaN(index) && state.cards[index].active) {
+        drawCard(index);
+    }
+});
+
+function drawCard(originalIndex) {
+    const cardObj = state.cards[originalIndex];
+    if (!cardObj.active) return;
+    cardObj.element.classList.add('active');
+    cardObj.active = false;
+    const rect = cardObj.element.getBoundingClientRect();
+    cardObj.element.style.position = 'fixed';
+    cardObj.element.style.left = rect.left + 'px';
+    cardObj.element.style.top = rect.top + 'px';
+    cardObj.element.style.transform = `scale(1) rotateX(0deg) rotateZ(0deg)`; 
+    cardObj.element.style.zIndex = '2000';
+    cardObj.element.style.transition = 'all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1)';
+    document.body.appendChild(cardObj.element);
+    cardObj.element.offsetHeight; 
+    const placeholder = document.createElement('div');
+    placeholder.className = 'table-slot';
+    tableArea.appendChild(placeholder);
+    const targetRect = placeholder.getBoundingClientRect();
+    cardObj.element.style.left = targetRect.left + 'px';
+    cardObj.element.style.top = targetRect.top + 'px';
+    cardObj.element.classList.add('flipped');
+    state.cards.forEach((c, i) => {
+        if (i > originalIndex) c.visualIndex -= 1; 
+    });
+}
+
+function update() {
+    const centerX = window.innerWidth / 2;
+    const anchorY = window.innerHeight + CONFIG.fanYOffset; 
+    const stackX = centerX;
+    const stackY = window.innerHeight - 50; 
+    if (state.shufflePhase === 'in') {
+        state.expansion -= 0.04; 
+        state.fanAngle = state.fanAngle * 0.9;
+        if (state.expansion <= 0) {
+            state.expansion = 0;
+            state.fanAngle = 0;
+            initDeck();
+            state.shufflePhase = 'out';
+            state.dealCount = 0;
+        }
+    } else if (state.shufflePhase === 'out') {
+        state.expansion = 1;
+        state.dealCount += 2.5; 
+        if (state.dealCount >= 78) {
+            state.dealCount = 78;
+            state.shufflePhase = null;
+        }
+    } else {
+        if (!state.isDragging) {
+            state.fanAngle += state.velocity;
+            state.velocity *= CONFIG.friction;
+            if (Math.abs(state.velocity) < 0.001) state.velocity = 0;
+        }
+    }
+    const totalActive = state.cards.filter(c => c.active).length;
+    const baseStep = 360 / (totalActive > 0 ? totalActive : 1);
+    const angleStep = baseStep * (state.shufflePhase === 'out' ? 1 : state.expansion);
+    const offsetX = window.innerWidth < 768 ? 50 : 70;
+    const offsetY = window.innerWidth < 768 ? 80 : 110;
+    state.cards.forEach((card) => {
+        if (!card.active) return;
+        const baseAngle = state.fanAngle + (card.visualIndex * angleStep);
+        let normalizedAngle = baseAngle % 360;
+        if (normalizedAngle > 180) normalizedAngle -= 360;
+        if (normalizedAngle < -180) normalizedAngle += 360;
+        const angleRad = normalizedAngle * (Math.PI / 180);
+        const targetX = centerX + Math.sin(angleRad) * CONFIG.fanRadius;
+        const targetY = anchorY - Math.cos(angleRad) * CONFIG.fanRadius;
+        const targetRot = normalizedAngle;
+        const targetZIndex = 1000 + Math.floor(normalizedAngle);
+        let finalX = targetX;
+        let finalY = targetY;
+        let finalRot = targetRot;
+        let finalTilt = CONFIG.tiltAngle;
+        if (state.shufflePhase === 'out') {
+            if (card.visualIndex > Math.ceil(state.dealCount)) {
+                finalX = stackX;
+                finalY = stackY;
+                finalRot = 0;
+                finalTilt = 0; 
+                card.element.style.display = 'none'; 
+            } else if (card.visualIndex === Math.floor(state.dealCount)) {
+                const progress = state.dealCount % 1; 
+                finalX = stackX + (targetX - stackX) * progress;
+                finalY = stackY + (targetY - stackY) * progress;
+                finalRot = targetRot * progress;
+                finalTilt = CONFIG.tiltAngle * progress;
+                card.element.style.display = 'block';
+            } else {
+                card.element.style.display = 'block';
+            }
+        } else if (state.shufflePhase === 'in') {
+            card.element.style.display = 'block';
+        } else {
+             if (Math.abs(normalizedAngle) > 100) {
+                card.element.style.display = 'none';
+                return;
+            } else {
+                card.element.style.display = 'block';
+            }
+        }
+        card.element.style.transform = `translate3d(${finalX - offsetX}px, ${finalY - offsetY}px, 0) rotateX(${finalTilt}deg) rotateZ(${finalRot}deg)`;
+        card.element.style.zIndex = targetZIndex;
+    });
+    requestAnimationFrame(update);
+}
+
+initDeck();
+requestAnimationFrame(update);
+shuffleBtn.addEventListener('click', startShuffleSequence);
+window.addEventListener('resize', () => {
+    if (window.innerWidth < 768) {
+        CONFIG.fanRadius = 300;
+        CONFIG.fanYOffset = 300;
+        CONFIG.tiltAngle = 55;
+    } else {
+        CONFIG.fanRadius = 550;
+        CONFIG.fanYOffset = 550;
+        CONFIG.tiltAngle = 60;
+    }
+});
+</script>
+</body>
+</html>

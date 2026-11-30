@@ -1,0 +1,40 @@
+# virtualenv
+.venv/
+venv/
+
+# local models and large weights
+*.gguf
+models/
+weights/
+model/
+checkpoints/
+*.pt
+*.bin
+
+# python/cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# git & docker artifacts
+.git/
+.gitignore
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
+
+

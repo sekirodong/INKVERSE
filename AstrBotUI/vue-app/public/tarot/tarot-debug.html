@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塔罗牌调试</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #0f172a;
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            background: #1e293b;
+        }
+        .success { border-left: 4px solid #22c55e; }
+        .error { border-left: 4px solid #ef4444; }
+        .warning { border-left: 4px solid #f59e0b; }
+        pre {
+            background: #1e293b;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        button {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔮 塔罗牌功能调试</h1>
+    
+    <div id="status"></div>
+    
+    <button onclick="testAPI()">1. 测试 /cards API</button>
+    <button onclick="testCORS()">2. 测试 CORS</button>
+    <button onclick="testLoad()">3. 完整加载测试</button>
+    
+    <div id="result"></div>
+
+    <script>
+        const statusDiv = document.getElementById('status');
+        const resultDiv = document.getElementById('result');
+        
+        function log(message, type = 'info') {
+            const className = type === 'error' ? 'error' : type === 'success' ? 'success' : 'warning';
+            statusDiv.innerHTML += `<div class="status ${className}">${message}</div>`;
+        }
+        
+        async function testAPI() {
+            statusDiv.innerHTML = '';
+            resultDiv.innerHTML = '';
+            
+            log('📡 测试 /cards API...', 'info');
+            
+            try {
+                const response = await fetch('/cards');
+                log(`状态码: ${response.status}`, response.ok ? 'success' : 'error');
+                log(`Content-Type: ${response.headers.get('content-type')}`, 'info');
+                
+                const text = await response.text();
+                log(`响应长度: ${text.length} 字符`, 'info');
+                
+                try {
+                    const data = JSON.parse(text);
+                    log(`✅ JSON 解析成功！加载了 ${data.length} 张塔罗牌`, 'success');
+                    
+                    resultDiv.innerHTML = `<h3>前 3 张牌：</h3><pre>${JSON.stringify(data.slice(0, 3), null, 2)}</pre>`;
+                } catch (e) {
+                    log(`❌ JSON 解析失败: ${e.message}`, 'error');
+                    resultDiv.innerHTML = `<h3>原始响应：</h3><pre>${text.substring(0, 500)}</pre>`;
+                }
+                
+            } catch (error) {
+                log(`❌ 请求失败: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testCORS() {
+            statusDiv.innerHTML = '';
+            resultDiv.innerHTML = '';
+            
+            log('🔒 测试 CORS 配置...', 'info');
+            
+            try {
+                const response = await fetch('/cards', {
+                    method: 'GET',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                log(`Access-Control-Allow-Origin: ${response.headers.get('access-control-allow-origin') || '未设置'}`, 'info');
+                log(`Access-Control-Allow-Methods: ${response.headers.get('access-control-allow-methods') || '未设置'}`, 'info');
+                
+                if (response.ok) {
+                    log('✅ CORS 配置正常', 'success');
+                } else {
+                    log(`⚠️ 响应状态: ${response.status}`, 'warning');
+                }
+                
+            } catch (error) {
+                log(`❌ CORS 测试失败: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testLoad() {
+            statusDiv.innerHTML = '';
+            resultDiv.innerHTML = '';
+            
+            log('🎴 完整加载测试...', 'info');
+            
+            try {
+                // 1. 测试 API
+                log('步骤 1: 获取数据...', 'info');
+                const response = await fetch('/cards');
+                const cards = await response.json();
+                log(`✅ 获取到 ${cards.length} 张牌`, 'success');
+                
+                // 2. 测试数据结构
+                log('步骤 2: 验证数据结构...', 'info');
+                const firstCard = cards[0];
+                const hasName = firstCard.hasOwnProperty('name');
+                const hasDescription = firstCard.hasOwnProperty('description');
+                const hasImage = firstCard.hasOwnProperty('image');
+                
+                log(`name: ${hasName ? '✅' : '❌'}`, hasName ? 'success' : 'error');
+                log(`description: ${hasDescription ? '✅' : '❌'}`, hasDescription ? 'success' : 'error');
+                log(`image: ${hasImage ? '✅' : '❌'}`, hasImage ? 'success' : 'error');
+                
+                // 3. 测试图片路径
+                log('步骤 3: 测试图片路径...', 'info');
+                const imgPath = firstCard.image;
+                log(`图片路径: ${imgPath}`, 'info');
+                
+                const img = new Image();
+                img.onload = () => log(`✅ 图片加载成功: ${imgPath}`, 'success');
+                img.onerror = () => log(`❌ 图片加载失败: ${imgPath}`, 'error');
+                img.src = imgPath;
+                
+                // 4. 显示结果
+                resultDiv.innerHTML = `
+                    <h3>✅ 所有测试通过！</h3>
+                    <p>塔罗牌数据已就绪，共 ${cards.length} 张牌</p>
+                    <h4>示例数据：</h4>
+                    <pre>${JSON.stringify(firstCard, null, 2)}</pre>
+                `;
+                
+            } catch (error) {
+                log(`❌ 测试失败: ${error.message}`, 'error');
+                resultDiv.innerHTML = `<pre>${error.stack}</pre>`;
+            }
+        }
+        
+        // 自动运行测试
+        window.addEventListener('load', () => {
+            log('🚀 页面加载完成，点击按钮开始测试', 'info');
+        });
+    </script>
+</body>
+</html>

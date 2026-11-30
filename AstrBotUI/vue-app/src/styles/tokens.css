@@ -1,0 +1,143 @@
+/* ==========================================================================
+ * Astryx 墨见浮生 — Song-Dynasty Editorial Scroll Design System (方向 A)
+ * Three-Layer Token Architecture: Primitive -> Semantic -> Component/ElementPlus
+ * ========================================================================== */
+
+:root {
+  /* 1. Primitive Tokens (宋韵矿物色板) */
+  --raw-xuan-paper: #f6f3ec;
+  --raw-xuan-elevated: #fcfbf8;
+  --raw-xuan-muted: #efeae0;
+  --raw-xuan-deep: #e6dfd2;
+
+  --raw-ink-deep: #1f2326;
+  --raw-ink-medium: #4a5056;
+  --raw-ink-soft: #757c82;
+
+  --raw-cinnabar: #b8433e;
+  --raw-cinnabar-hover: #9c3530;
+  --raw-cinnabar-soft: rgba(184, 67, 62, 0.09);
+
+  --raw-celadon: #4f7267;
+  --raw-celadon-hover: #3e5b52;
+  --raw-celadon-soft: rgba(79, 114, 103, 0.1);
+
+  --raw-ochre: #b5853b;
+  --raw-ochre-hover: #996e2c;
+  --raw-ochre-soft: rgba(181, 133, 59, 0.12);
+
+  --raw-indigo: #395266;
+  --raw-indigo-soft: rgba(57, 82, 102, 0.1);
+
+  /* 2. Semantic Tokens */
+  --bg-canvas: var(--raw-xuan-paper);
+  --bg-surface: var(--raw-xuan-elevated);
+  --bg-subtle: var(--raw-xuan-muted);
+
+  --text-primary: var(--raw-ink-deep);
+  --text-secondary: var(--raw-ink-medium);
+  --text-muted: var(--raw-ink-soft);
+
+  --brand-seal: var(--raw-cinnabar);
+  --brand-seal-hover: var(--raw-cinnabar-hover);
+  --brand-celadon: var(--raw-celadon);
+  --brand-gold: var(--raw-ochre);
+
+  --border-hairline: rgba(31, 35, 38, 0.1);
+  --border-hairline-strong: rgba(31, 35, 38, 0.18);
+
+  --shadow-scroll: 0 1px 2px rgba(31, 35, 38, 0.04), 0 8px 24px -12px rgba(31, 35, 38, 0.08);
+  --shadow-scroll-hover: 0 2px 6px rgba(31, 35, 38, 0.06), 0 14px 30px -14px rgba(31, 35, 38, 0.12);
+
+  --radius-seal: 4px;
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --radius-sheet: 20px;
+
+  --font-serif-ink: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans-clean: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+
+  /* 3. Element Plus Theme Unification (前后台视觉同源) */
+  --el-color-primary: #4f7267;
+  --el-color-primary-light-3: #719187;
+  --el-color-primary-light-5: #95afa6;
+  --el-color-primary-light-7: #bccec8;
+  --el-color-primary-light-8: #d2dfdb;
+  --el-color-primary-light-9: #eff4f2;
+  --el-color-primary-dark-2: #3e5b52;
+
+  --el-color-danger: #b8433e;
+  --el-color-warning: #b5853b;
+  --el-color-success: #4f7267;
+  --el-color-info: #757c82;
+
+  --el-bg-color: #fcfbf8;
+  --el-bg-color-page: #f6f3ec;
+  --el-bg-color-overlay: #fcfbf8;
+  --el-text-color-primary: #1f2326;
+  --el-text-color-regular: #4a5056;
+  --el-text-color-secondary: #757c82;
+  --el-border-color: rgba(31, 35, 38, 0.12);
+  --el-border-color-light: rgba(31, 35, 38, 0.08);
+  --el-border-color-lighter: rgba(31, 35, 38, 0.06);
+  --el-border-radius-base: 8px;
+}
+
+/* Song-Dynasty Scroll Surface Utilities */
+.song-canvas {
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(rgba(31, 35, 38, 0.025) 1px, transparent 0),
+    linear-gradient(180deg, rgba(252, 251, 248, 0.55) 0%, rgba(246, 243, 236, 0) 320px);
+  background-size: 24px 24px, 100% 100%;
+  color: var(--text-primary);
+}
+
+.song-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-scroll);
+  transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+
+.song-card-interactive:hover {
+  border-color: var(--border-hairline-strong);
+  box-shadow: var(--shadow-scroll-hover);
+}
+
+.song-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--brand-seal);
+  color: var(--brand-seal);
+  background-color: var(--raw-cinnabar-soft);
+  border-radius: var(--radius-seal);
+  font-family: var(--font-serif-ink);
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+.song-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-hairline-strong), transparent);
+}
+
+/* Accessible focus ring across all interactive elements */
+:focus-visible {
+  outline: 2px solid var(--brand-celadon);
+  outline-offset: 2px;
+}
+
+/* Respect user reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

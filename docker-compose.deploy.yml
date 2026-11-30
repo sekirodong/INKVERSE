@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: astryx-redis
+    restart: always
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+
+  backend:
+    build:
+      context: ./AstrBot
+      dockerfile: Dockerfile
+    container_name: astryx-backend
+    restart: always
+    depends_on:
+      - redis
+    env_file:
+      - .env
+    environment:
+      - FLASK_ENV=production
+      - REDIS_URL=redis://redis:6379/0
+      # SECRET_KEY 必须通过 .env 提供（严禁硬编码）
+      # Database connection based on existing config
+      - DATABASE_URL=${DATABASE_URL:-sqlite:////app/instance/data.db}
+    volumes:
+      - backend_data:/app/data
+      - backend_instance:/app/instance
+
+  frontend:
+    build:
+      context: ./AstrBotUI/vue-app
+      dockerfile: Dockerfile
+    container_name: astryx-frontend
+    restart: always
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./23900282_www.astryx.top_nginx:/etc/nginx/ssl:ro
+
+volumes:
+  redis_data:
+  backend_data:
+  backend_instance:

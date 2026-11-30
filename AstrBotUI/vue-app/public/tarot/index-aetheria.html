@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHERIA - 塔罗灵视</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles-aetheria.css">
+</head>
+<body>
+    <div class="bg-layer"></div>
+    <div class="bg-pattern"></div>
+    
+    <header>
+        <div class="logo">
+            <svg class="logo-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+            </svg>
+            <span class="logo-text">AETHERIA</span>
+            <span class="logo-subtitle">塔罗灵视</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div id="input-phase" class="glass-card">
+            <h2 class="card-title">建立灵性连结</h2>
+            <p class="card-subtitle">请在下方输入你的能量状态，以便塔罗与你调频共振。</p>
+            
+            <div class="form-section">
+                <label class="section-label">1. 专注领域 (Focus Domain)</label>
+                <div class="domain-grid" id="domain-grid"></div>
+            </div>
+
+            <div class="form-section">
+                <label class="section-label">2. 能量状态 (Current Energy)</label>
+                <div class="energy-container">
+                    <input type="text" id="energy-keyword" class="energy-input" placeholder="当前情绪关键词 (如: 焦虑, 期待)">
+                    <div class="energy-slider-container">
+                        <input type="range" id="energy-level" class="energy-slider" min="1" max="10" value="5">
+                        <div class="energy-labels">
+                            <span>平静</span>
+                            <span class="energy-value">强度: <span id="energy-display">5</span></span>
+                            <span>激烈</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <label class="section-label">3. 现实锚点 (Reality Anchor)</label>
+                <input type="text" id="anchor-input" class="anchor-input" placeholder="用一句话描述你当前的处境...">
+            </div>
+
+            <button id="start-btn" class="gold-button" disabled>开始洗牌 & 连结</button>
+        </div>
+
+        <div id="loading-phase" class="loading-container hidden">
+            <svg class="spinner" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+            </svg>
+            <h2 class="loading-text">正在与宇宙意识同频...</h2>
+        </div>
+
+        <div id="reading-phase" class="reading-container hidden">
+            <!-- 左侧：聊天对话框 -->
+            <div class="seer-section-left">
+                <div class="chat-header">
+                    <div class="seer-info">
+                        <div class="seer-avatar">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>虚空先知 (The Seer)</h3>
+                            <p class="status">
+                                <span class="status-dot"></span>
+                                DeepSeek 连结中
+                            </p>
+                        </div>
+                    </div>
+                    <button id="insight-btn" class="insight-btn">
+                        <svg class="insight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                        </svg>
+                        深度启示
+                    </button>
+                </div>
+                
+                <div id="chat-area" class="chat-area"></div>
+                
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" class="chat-input" placeholder="向先知询问更多指引..." disabled>
+                    <button id="send-btn" class="send-btn">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <button id="reset-btn" class="reset-btn-left">
+                    <svg class="reset-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    重新开始
+                </button>
+            </div>
+
+            <!-- 右侧：3D塔罗牌界面（iframe嵌入原有界面） -->
+            <div class="tarot-3d-section">
+                <iframe id="tarot-iframe" src="/tarot/tarot-3d.html" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-aetheria.js"></script>
+</body>
+</html>

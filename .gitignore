@@ -1,0 +1,113 @@
+# Environment / secrets — 严禁提交真实凭证
+.env
+.env.local
+.env.production
+.env.development
+**/.env
+**/.env.local
+**/.env.production
+**/.env.development
+# 仅允许提交模板
+!.env.example
+!.env.template
+!**/.env.example
+!**/.env.template
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Env
+.venv/
+venv/
+env/
+
+# Node / Vite
+node_modules/
+dist/
+dist-mobile/
+*.local
+
+# Build / cache
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# SSL Certificates / private keys
+ssl/*.crt
+ssl/*.key
+ssl/*.pem
+ssl/*.p12
+ssl/*.pfx
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / 临时输出
+*.log
+logs/
+audit_output.txt
+*_logs.txt
+backend_*.log
+remote_*.txt
+remote_*.log
+
+# Deploy artifacts
+AstrBot_deploy.zip
+deploy/backend/
+deploy/frontend-dist/
+
+# Backup
+*.bak
+backup_*.sql
+backup_*.rdb
+Astrbot_data_backup_*
+
+# Local config with secrets
+deploy_config.py
+deploy_config.local.py
+
+# 凭证/密钥文档目录（仅本地保留）
+astryx/
+23900282_www.astryx.top_nginx/
+**/支付网关.txt
+**/astryx.txt
+
+# 本地运行数据卷与大体积归档包
+Astrbot_data/
+*.tar
+*.tar.gz
+*.zip
+
+# 本地工具/AI 配置与缓存
+.21st/
+.kiro/
+.playwright-mcp/
+
+# Playbook 门禁临时产物与本地 hook 配置
+.githooks/gate.env
+artifacts/gate-*.json
+artifacts/last-gate.json
+artifacts/gitleaks.json
+artifacts/deps-osv.json
+
+# Gunicorn runtime socket
+*.ctl

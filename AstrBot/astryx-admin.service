@@ -1,0 +1,54 @@
+[Unit]
+Description=Astryx Admin Backend Service
+Documentation=https://docs.astryx.top
+After=network.target mysql.service redis.service
+Wants=mysql.service redis.service
+
+[Service]
+Type=notify
+User=www-data
+Group=www-data
+
+# 工作目录（修改为实际路径）
+WorkingDirectory=/path/to/AstrBot/AstrBot
+
+# 环境变量
+Environment="PATH=/path/to/AstrBot/AstrBot/.venv/bin"
+Environment="FLASK_ENV=production"
+
+# 启动命令
+ExecStart=/path/to/AstrBot/AstrBot/.venv/bin/gunicorn \
+    -c gunicorn_config.py \
+    --bind 127.0.0.1:5000 \
+    --workers 4 \
+    --worker-class sync \
+    --timeout 120 \
+    --access-logfile logs/gunicorn_access.log \
+    --error-logfile logs/gunicorn_error.log \
+    --log-level info \
+    run:app
+
+# 重载命令
+ExecReload=/bin/kill -s HUP $MAINPID
+
+# 进程管理
+KillMode=mixed
+KillSignal=SIGTERM
+TimeoutStopSec=10
+Restart=on-failure
+RestartSec=10s
+
+# 安全设置
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/path/to/AstrBot/AstrBot/logs
+ReadWritePaths=/path/to/AstrBot/AstrBot/instance
+
+# 资源限制
+LimitNOFILE=65536
+LimitNPROC=4096
+
+[Install]
+WantedBy=multi-user.target
